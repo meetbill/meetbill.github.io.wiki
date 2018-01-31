@@ -12,6 +12,8 @@
 >   * fork[就是程序里直接调用另外一个脚本],exec,source的区别
 > * python(算法) 相关
 >   * 排序 
+> * docker 相关
+>   * docker 中网络模式
 ## 二面
 > * openstack 组件
 > * redis

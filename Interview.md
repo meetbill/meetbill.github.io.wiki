@@ -11,7 +11,7 @@
 >   * 父进程传递个子进程的变量，子进程变量改变后，父进程是否改变
 >   * fork[就是程序里直接调用另外一个脚本],exec,source的区别
 > * python(算法) 相关
->   * 排序 
+>   * [排序](https://github.com/BillWang139967/op_practice_book/wiki/algorithm) 
 > * docker 相关
 >   * [docker 中网络模式](https://github.com/BillWang139967/op_practice_book/blob/master/doc/cloud/docker.md#docker-%E7%BD%91%E7%BB%9C)
 >   * docker 为什么会比虚拟机的启动速度快

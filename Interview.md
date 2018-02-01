@@ -2,7 +2,7 @@
 ## 一面
 > * 项目相关
 >   * zabbix 组件
->     * 需要说出组件之间的工作原理
+>     * [需要说出组件作用，主要 server 中各个进程的作用](https://github.com/BillWang139967/zabbix_install/wiki/zabbix_server)
 >   * 如何评价一个监控的服务是比较好的
 > * shell 相关
 >   * `$$ $! $? $* $@ $# $0` 等特殊变量含义

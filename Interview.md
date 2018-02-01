@@ -13,7 +13,7 @@
 > * python(算法) 相关
 >   * 排序 
 > * docker 相关
->   * docker 中网络模式
+>   * [docker 中网络模式](https://github.com/BillWang139967/op_practice_book/blob/master/doc/cloud/docker.md#docker-%E7%BD%91%E7%BB%9C)
 >   * docker 为什么会比虚拟机的启动速度快
 ## 二面
 > * openstack 组件

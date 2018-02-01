@@ -5,7 +5,7 @@
 >     * [需要说出组件作用，主要 server 中各个进程的作用](https://github.com/BillWang139967/zabbix_install/wiki/zabbix_server)
 >   * 如何评价一个监控的服务是比较好的
 > * shell 相关
->   * `$$ $! $? $* $@ $# $0` 等特殊变量含义
+>   * `$$ $! $? $* $@ $# $0` 等[特殊变量](https://github.com/BillWang139967/op_practice_book/blob/master/doc/Linux/shell.md#22-bash-%E4%B8%AD%E7%9A%84%E5%8F%98%E9%87%8F)含义
 >   * `双引号 和 单引号区别`
 >   * `$xx 和 ${xx} 区别`
 >   * 父进程传递个子进程的变量，子进程变量改变后，父进程是否改变

@@ -20,7 +20,7 @@
 > * redis
 >   * redis 高可用
 > * python(算法)相关
->   * 启动3个线程，将[1,2,3,4,5,6]依次输出
+>   * 启动3个线程，将[1,2,3,4,5,6]依次输出---[程序](https://github.com/BillWang139967/op_practice_book/wiki/algorithm)
 >   * ascii多少个字符？一个屏幕的字符串，写出程序找出不属于ascii里面的字符(ascii 占用的是一个字节，，比大小就可以)
 >   * 写程序去掉一个字符串中的“AB”(考虑下ABABAB，AAABBB)
 > * 常见操作

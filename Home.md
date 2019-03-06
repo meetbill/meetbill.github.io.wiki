@@ -4,5 +4,7 @@
 
 日常程序要：Dogfood（Eating your own dog food “吃你自家的狗粮”，即先自己用起来。）
 
+同时文档，测试，支持这几点非常重要
+
 > * [日常菜谱](https://github.com/meetbill/meetbill.github.io/wiki/cookbook)
 > * [面试](https://github.com/meetbill/meetbill.github.io/wiki/Interview)

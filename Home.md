@@ -8,3 +8,6 @@
 
 > * [日常菜谱](https://github.com/meetbill/meetbill.github.io/wiki/cookbook)
 > * [面试](https://github.com/meetbill/meetbill.github.io/wiki/Interview)
+
+## 其他
+两会（解决民生难点、纾解社会痛点、聚焦发展重点）

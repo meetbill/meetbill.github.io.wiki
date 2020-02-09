@@ -8,6 +8,7 @@
 
 > * [日常菜谱](https://github.com/meetbill/meetbill.github.io/wiki/cookbook)
 > * [面试](https://github.com/meetbill/meetbill.github.io/wiki/Interview)
+> * [述职](https://github.com/meetbill/meetbill.github.io/wiki/report)
 
 ## Mac 下工具
 > OmniGraffle 流程图

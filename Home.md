@@ -8,6 +8,7 @@
 
 > * [日常菜谱](https://github.com/meetbill/meetbill.github.io/wiki/cookbook)
 > * [面试](https://github.com/meetbill/meetbill.github.io/wiki/Interview)
+>   * [如何正确高效地使用LeetCode？](https://www.zhihu.com/question/26580300/answer/701280763)
 > * [述职](https://github.com/meetbill/meetbill.github.io/wiki/report)
 
 ## Mac 下工具

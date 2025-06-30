@@ -22,7 +22,7 @@
 > * python(算法)相关
 >   * 启动3个线程，将[1,2,3,4,5,6]依次输出---[程序](https://github.com/BillWang139967/op_practice_book/wiki/algorithm)
 >   * ascii多少个字符？一个屏幕的字符串，写出程序找出不属于ascii里面的字符(ascii 占用的是一个字节，，比大小就可以)
->   * 写程序去掉一个字符串中的“AB”(考虑下ABABAB，AAABBB)
+>   * 写程序去掉一个字符串中的“AB”(考虑下ABABAB，AAABBB)，仅循环一次(O(n))
 > * 常见操作
 >   * 两个系统进行迁移，即A系统要迁移到B系统，要考虑的事情
 ## 三面
